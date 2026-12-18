@@ -1,0 +1,204 @@
+
+/* CONFIGURACION GENERAL */
+
+body {
+    background-color: #10101a;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* LOGO */
+
+.logo {
+    color: #a855f7 !important;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+/* MENU */
+
+.navbar {
+    border-bottom: 2px solid #8b5cf6;
+}
+
+.nav-link:hover {
+    color: #a855f7 !important;
+}
+
+.dropdown-menu {
+    background-color: #202030;
+}
+
+.dropdown-item {
+    color: white;
+}
+
+.dropdown-item:hover {
+    background-color: #8b5cf6;
+    color: white;
+}
+
+/* CARRUSEL */
+
+.imagen-carrusel {
+    height: 500px;
+    object-fit: cover;
+    filter: brightness(55%);
+}
+
+.carousel-caption {
+    bottom: 100px;
+}
+
+.carousel-caption h2 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #c084fc;
+}
+
+/* TITULOS */
+
+.titulo {
+    color: #a855f7;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* TARJETAS */
+
+.tarjeta {
+    background-color: #202030;
+    border: 1px solid #39394d;
+    color: white;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    border-color: #a855f7;
+    box-shadow: 0 5px 20px #8b5cf655;
+}
+
+.tarjeta img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-title {
+    color: #c084fc;
+    font-weight: bold;
+}
+
+.card-text {
+    color: #cccccc;
+    line-height: 1.5;
+}
+
+/* PRECIOS */
+
+.precio {
+    color: #4ade80;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* BOTONES */
+
+.btn-comprar {
+    background-color: #8b5cf6;
+    color: white;
+    font-weight: bold;
+    border: none;
+}
+
+.btn-comprar:hover {
+    background-color: #6d28d9;
+    color: white;
+}
+
+/* NOSOTROS */
+
+.nosotros {
+    background-color: #202030;
+}
+
+.nosotros h2 {
+    color: #a855f7;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.nosotros p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+/* FOOTER */
+
+.footer {
+    background-color: #080810;
+    color: #cccccc;
+}
+
+.footer h5 {
+    color: #a855f7;
+    margin-bottom: 20px;
+}
+
+.lista-footer {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-footer li {
+    margin-bottom: 12px;
+}
+
+.lista-footer a {
+    color: #cccccc;
+    text-decoration: none;
+}
+
+.lista-footer a:hover {
+    color: #a855f7;
+}
+
+.redes a {
+    color: white;
+    font-size: 28px;
+    margin-right: 15px;
+}
+
+.redes a:hover {
+    color: #a855f7;
+}
+
+.footer hr {
+    border-color: #777;
+    margin-top: 35px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .imagen-carrusel {
+        height: 300px;
+    }
+
+    .carousel-caption {
+        bottom: 25px;
+    }
+
+    .carousel-caption h2 {
+        font-size: 22px;
+    }
+
+    .carousel-caption p {
+        font-size: 13px;
+    }
+
+}

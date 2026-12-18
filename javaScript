@@ -1,0 +1,58 @@
+
+// RECUPERAR CARRITO GUARDADO
+
+let carrito = JSON.parse(localStorage.getItem("carrito")) || {
+    cantidad: 0,
+    total: 0,
+    productos: []
+};
+
+
+// FUNCION PARA COMPRAR
+
+function comprar(nombre, precio, boton) {
+
+    // AUMENTAR CANTIDAD
+
+    carrito.cantidad++;
+
+    // SUMAR PRECIO
+
+    carrito.total += precio;
+
+    // AGREGAR PRODUCTO
+
+    carrito.productos.push({
+        nombre: nombre,
+        precio: precio
+    });
+
+    // GUARDAR EN LOCALSTORAGE
+
+    localStorage.setItem("carrito", JSON.stringify(carrito));
+
+    // CAMBIAR BOTON
+
+    boton.innerHTML = "✓ Agregado";
+    boton.classList.add("btn-success");
+
+    // MOSTRAR INFORMACION
+
+    alert(
+        "PRODUCTO AGREGADO AL CARRITO\n\n" +
+        "Videojuego: " + nombre + "\n" +
+        "Precio: " + precio + " Bs\n" +
+        "Cantidad de productos: " + carrito.cantidad + "\n" +
+        "Total acumulado: " + carrito.total + " Bs"
+    );
+
+    // RESTAURAR BOTON
+
+    setTimeout(function() {
+
+        boton.innerHTML = '<i class="bi bi-cart"></i> Comprar';
+        boton.classList.remove("btn-success");
+
+    }, 1500);
+
+}
